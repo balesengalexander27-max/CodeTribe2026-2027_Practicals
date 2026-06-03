@@ -1,0 +1,19 @@
+Algorithm for a Calculator:
+
+Step 1 : Select a number
+Step 2 : Select an operation(+ , - , * , / )
+Step 3 : Select a second number
+Step 4 : Calculate
+Step 5 : Provide Output
+
+Pseudo Code:
+Sorting Numbers in ascending order:
+5 , 3 , 9 , 15 , 1 
+
+Step 1: Write down the Numbers
+Step 2: Take the smallest number place it first.
+Step 3: Take the next smallest number place it second
+Step 4: Take the next smallest number place it third
+Step 5: Take the next smallest number place it fourth
+Step 6: Take the largest number place it largest
+Step 7: Display the sorted numbers
