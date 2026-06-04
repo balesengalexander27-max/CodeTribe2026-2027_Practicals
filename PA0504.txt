@@ -1,0 +1,1 @@
+An Interpreter is a program that read and executes source code directly per line, without translating the entire program into machine code.
